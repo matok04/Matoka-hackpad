@@ -1,6 +1,5 @@
 # hackpad_matoka
 
-![hackpad_matoka](imgur.com image replace me!)
 
 *A short description of the keyboard/project*
 
